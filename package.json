@@ -1,0 +1,25 @@
+{
+  "name": "atlas-cruceros-v1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aliuntravelsrl-hash/Atlas-cruceros-v1.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/aliuntravelsrl-hash/Atlas-cruceros-v1/issues"
+  },
+  "homepage": "https://github.com/aliuntravelsrl-hash/Atlas-cruceros-v1#readme",
+  "dependencies": {
+    "@mendable/firecrawl-js": "^4.28.2",
+    "dotenv": "^17.4.2"
+  }
+}
